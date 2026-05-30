@@ -1,0 +1,308 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+WindowsApplicationpwcontact
+</name>
+</assembly>
+<members>
+<member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2._B_LIVRAISONDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.CLIENTDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.COMMANDEDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2._DTAILS_COMMANDEDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.FOURNIRDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.FOURNISSEURDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2._LOGIN_AND_PASSWORDSDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.PRODUITDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.USERSDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2._B_LIVRAISONRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.CLIENTRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.COMMANDERow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2._DTAILS_COMMANDERow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.FOURNIRRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.FOURNISSEURRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2._LOGIN_AND_PASSWORDSRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.PRODUITRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.USERSRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2._B_LIVRAISONRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.CLIENTRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.COMMANDERowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2._DTAILS_COMMANDERowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.FOURNIRRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.FOURNISSEURRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2._LOGIN_AND_PASSWORDSRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.PRODUITRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2.USERSRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.B_LIVRAISONTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.CLIENTTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.COMMANDETableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.DTAILS_COMMANDETableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.FOURNIRTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.FOURNISSEURTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.LOGIN_AND_PASSWORDSTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.PRODUITTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.USERSTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.TableAdapterManager.UpdateUpdatedRows(WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.TableAdapterManager.UpdateInsertedRows(WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.TableAdapterManager.UpdateDeletedRows(WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.TableAdapterManager.UpdateAll(WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet2TableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet.COMMANDEDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet.COMMANDERow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet.COMMANDERowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSetTableAdapters.COMMANDETableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSetTableAdapters.TableAdapterManager.UpdateUpdatedRows(WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSetTableAdapters.TableAdapterManager.UpdateInsertedRows(WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSetTableAdapters.TableAdapterManager.UpdateDeletedRows(WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSetTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSetTableAdapters.TableAdapterManager.UpdateAll(WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSetTableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSetTableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSetTableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member><member name="P:WindowsApplication_pw_contact.My.Resources.Resources.ResourceManager">
+	<summary>
+  Retourne l'instance ResourceManager mise en cache utilisée par cette classe.
+</summary>
+</member><member name="P:WindowsApplication_pw_contact.My.Resources.Resources.Culture">
+	<summary>
+  Remplace la propriété CurrentUICulture du thread actuel pour toutes
+  les recherches de ressources à l'aide de cette classe de ressource fortement typée.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.My.Resources.Resources">
+	<summary>
+  Une classe de ressource fortement typée destinée, entre autres, à la consultation des chaînes localisées.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1._LOGIN_AND_PASSWORDSDataTable">
+	<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1._LOGIN_AND_PASSWORDSRow">
+	<summary>
+Represents strongly named DataRow class.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1._LOGIN_AND_PASSWORDSRowChangeEvent">
+	<summary>
+Row event argument class
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1">
+	<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1TableAdapters.LOGIN_AND_PASSWORDSTableAdapter">
+	<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member><member name="M:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1TableAdapters.TableAdapterManager.UpdateUpdatedRows(WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Update rows in top-down order.
+</summary>
+</member><member name="M:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1TableAdapters.TableAdapterManager.UpdateInsertedRows(WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Insert rows in top-down order.
+</summary>
+</member><member name="M:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1TableAdapters.TableAdapterManager.UpdateDeletedRows(WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1,System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Delete rows in bottom-up order.
+</summary>
+</member><member name="M:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1TableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+	<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member><member name="M:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1TableAdapters.TableAdapterManager.UpdateAll(WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1)">
+	<summary>
+Update all changes to the dataset.
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1TableAdapters.TableAdapterManager.UpdateOrderOption">
+	<summary>
+Update Order Option
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1TableAdapters.TableAdapterManager.SelfReferenceComparer">
+	<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member><member name="T:WindowsApplication_pw_contact.Database_FPA_GESTION_DE_STOCKDataSet1TableAdapters.TableAdapterManager">
+	<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member>
+</members>
+</doc>

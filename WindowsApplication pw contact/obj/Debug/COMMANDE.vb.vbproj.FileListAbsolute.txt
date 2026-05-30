@@ -1,0 +1,57 @@
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication pw contact.exe
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication pw contact.xml
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication pw contact.pdb
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.BLIVRAISON.resources
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.CLIENT.resources
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.COMMANDE.resources
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.DETAIL.resources
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.FOURNIR.resources
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.FOURNISSEUR.resources
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.MENUP.resources
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.Resources.resources
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.PRODUIT.resources
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\obj\Debug\COMMANDE.vb.vbproj.GenerateResource.Cache
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\bin\Debug\Database FPA GESTION DE STOCK.mdb
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\bin\Debug\WindowsApplication pw contact.exe
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\bin\Debug\WindowsApplication pw contact.pdb
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\bin\Debug\WindowsApplication pw contact.xml
+C:\Users\hp\Desktop\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.mot_de_passe.resources
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication pw contact.xml
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication pw contact.pdb
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\bin\Debug\Database FPA GESTION DE STOCK.mdb
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\bin\Debug\WindowsApplication pw contact.exe
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\bin\Debug\WindowsApplication pw contact.pdb
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\bin\Debug\WindowsApplication pw contact.xml
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.BLIVRAISON.resources
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.CLIENT.resources
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.COMMANDE.resources
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.DETAIL.resources
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.FOURNIR.resources
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.FOURNISSEUR.resources
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.MENUP.resources
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.mot_de_passe.resources
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.Resources.resources
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.PRODUIT.resources
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\obj\Debug\COMMANDE.vb.vbproj.GenerateResource.Cache
+C:\Users\hp\Desktop\Nouveau dossier (2)\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication pw contact.exe
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication pw contact.exe
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication pw contact.xml
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication pw contact.pdb
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\bin\Debug\Database FPA GESTION DE STOCK.mdb
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\bin\Debug\WindowsApplication pw contact.exe
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\bin\Debug\WindowsApplication pw contact.pdb
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\bin\Debug\WindowsApplication pw contact.xml
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.BLIVRAISON.resources
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.CLIENT.resources
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.COMMANDE.resources
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.DETAIL.resources
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.FOURNIR.resources
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.FOURNISSEUR.resources
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.MENUP.resources
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.mot_de_passe.resources
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.Resources.resources
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\obj\Debug\WindowsApplication_pw_contact.PRODUIT.resources
+C:\Users\hp\Desktop\projets gestion de stock\PF\WindowsApplication pw contact\obj\Debug\COMMANDE.vb.vbproj.GenerateResource.Cache
